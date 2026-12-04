@@ -34,7 +34,7 @@ Jadara University · Irbid, Jordan
 
 **Practical IoT & Embedded Systems Prototypes**  
 Designed and built hands-on hardware systems integrating microcontrollers (ESP32/ESP8266/Arduino) with environmental and security sensors for real-time monitoring, automation, and network alerts.  
-*Stack: Python · C++ · ESP32/ESP8266 · Sensors · Networking*
+*Stack: Python  · ESP32/ESP8266 · Sensors · Networking*
 
 **Data Analysis & Machine Learning Workflows**  
 Developed analytical notebooks focused on data cleaning, statistical exploration, visualization, and predictive modeling using Python's core data science ecosystem.  
